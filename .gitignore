@@ -1,0 +1,11 @@
+# Abaikan file cache bawaan Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Abaikan pengaturan lokal VS Code
+.vscode/
+
+# Abaikan file sistem operasi
+.DS_Store
+Thumbs.db
