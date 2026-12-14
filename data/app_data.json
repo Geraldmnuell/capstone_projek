@@ -1,0 +1,18 @@
+{
+    "portfolio_id": "PRT-001",
+    "owner_name": "Mahasiswa Informatika",
+    "security_pin": "123456",
+    "total_value": 150000.0,
+    "allocations": [
+        {
+            "asset_ticker": "BBCA",
+            "units": 10.0,
+            "buy_price": 10000.0
+        },
+        {
+            "asset_ticker": "BBCA",
+            "units": 5.0,
+            "buy_price": 10000.0
+        }
+    ]
+}
